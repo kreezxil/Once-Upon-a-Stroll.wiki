@@ -2,8 +2,10 @@
 ["General Booleans"]
 	#Should player paths render?
 	v_pathPlayers = true
-	#Should mob paths render?
-	v_pathMobs = true
+	#Should paths be more than dirt and thus permanent
+	v_fullPaths = false
+	#Should mob paths render? This can lag your world
+	v_pathMobs = false
 
 ["Player Paths"]
 	#Upper bound for the randomizer default: 1000.0D
